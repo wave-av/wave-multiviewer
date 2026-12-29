@@ -27,7 +27,7 @@ Same as wave-desktop and wave-monitor: Electron 34 + electron-vite + React 19 + 
 ## Foundation chassis
 
 - CODEOWNERS @wave-av/streaming-team
-- `.foundation-version` pinned to shared rules commit `fd0e188`
+- `.foundation-version` pins the shared rules at `v1`
 - `foundation-gate.yml` + `_checks.yml` inline (public-repo path)
 - `SECRETS.md`, `CONTRIBUTING.md`, `threat-model.md`
 

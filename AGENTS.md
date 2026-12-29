@@ -12,7 +12,7 @@ Top-level directories: build, electron, scripts, src.
 ## GUIDELINES
 
 - Every capability ships its four renderings (API + CLI + SDK + MCP); the API is the authority.
-- No secrets in git — credential values live in Doppler; keys arrive via ${DOPPLER:KEY} refs or dpg.mjs.
+- No secrets in git — credential values live in Doppler; keys arrive via ${DOPPLER:KEY} refs or an internal helper.
 - Public repos carry LICENSE in the same commit as first code.
 - Tests ship with the artifact in the same PR — no test, no ship; a green suite is not a live system.
 - Plans/runbooks live in this repo's plans/ dir, never scattered.
