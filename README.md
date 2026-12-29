@@ -27,7 +27,7 @@ Same as wave-desktop and wave-monitor: Electron 34 + electron-vite + React 19 + 
 ## Foundation chassis
 
 - CODEOWNERS @wave-av/streaming-team
-- `.foundation-version` pinned to wave-foundation@`fd0e188`
+- `.foundation-version` pinned to shared rules commit `fd0e188`
 - `foundation-gate.yml` + `_checks.yml` inline (public-repo path)
 - `SECRETS.md`, `CONTRIBUTING.md`, `threat-model.md`
 
@@ -46,7 +46,7 @@ Same as wave-desktop and wave-monitor: Electron 34 + electron-vite + React 19 + 
 | W3 | Dante audio meters via AES67 fallback | pending |
 | W4 | Multiview composite → WebRTC push to wave-realtime-edge | pending |
 
-[plane]: https://github.com/wave-av/wave-foundation/blob/master/frameworks/protocol-plane/README.md
+[plane]: https://github.com/wave-av/wave-foundation-public/blob/main/frameworks/protocol-plane/README.md
 
 ---
 
